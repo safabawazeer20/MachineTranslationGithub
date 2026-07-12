@@ -98,3 +98,8 @@ Bonjour, comment allez-vous ?
 - The trained model (`translator.keras`) is relatively large, which can make deployment on some free cloud hosting platforms challenging due to storage or memory limitations.
 - I attempted to deploy the application on platforms such as Render and Railway. Although the project runs successfully locally using Docker, I encountered deployment issues related to the large model file and hosting platform limitations.
 
+## 5. Application Preview
+The following screenshot shows the English-to-French translation interface in action.
+
+![Application Preview](app_preview.png)
+
