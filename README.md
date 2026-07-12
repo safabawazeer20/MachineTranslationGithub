@@ -3,14 +3,14 @@
 
 Deployment Note: The project was prepared for online deployment and uploaded to GitHub. I attempted deployment on both Render and Railway. However, due to issues related to the large translator.keras model file (Git LFS handling and hosting platform limitations), the online deployment was not completed successfully. The application runs correctly locally using Docker.
 
-## Describe what your model does:
+## 1. Describe what your model does:
    
 This project is an English-to-French Neural Machine Translation (NMT) application. The model translates English sentences into French using a deep learning model trained on a parallel English–French dataset.
 
 The application provides a simple web interface built with Flask, where users can enter an English sentence and receive the corresponding French translation. The trained model is loaded from a `.keras` file and performs translation in real time.
 
 
-## Running the Application with Docker
+## 2. Running the Application with Docker
 
 ### Prerequisites
 
