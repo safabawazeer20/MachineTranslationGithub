@@ -10,9 +10,6 @@ This project is an English-to-French Neural Machine Translation (NMT) applicatio
 The application provides a simple web interface built with Flask, where users can enter an English sentence and receive the corresponding French translation. The trained model is loaded from a `.keras` file and performs translation in real time.
 
 
-
-
-2. Include setup instructions for running it locally via Docker
 ## Running the Application with Docker
 
 ### Prerequisites
@@ -49,7 +46,7 @@ http://127.0.0.1:5001
 
 The application will be available through this address.
 
-3. How to Use the Interface
+
 
    ## How to Use the Interface
 
@@ -92,4 +89,5 @@ Hello, how are you?
 Bonjour, comment allez-vous ?
 
 ```
-4. Known Issues or Limitations
+## Known Issues and Limitations
+
