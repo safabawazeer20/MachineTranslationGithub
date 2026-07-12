@@ -48,7 +48,7 @@ The application will be available through this address.
 
 
 
-   ## How to Use the Interface
+   ## 3. How to Use the Interface
 
 The application can be launched using either **Docker** or **Python**.
 
@@ -89,5 +89,12 @@ Hello, how are you?
 Bonjour, comment allez-vous ?
 
 ```
-## Known Issues and Limitations
+## 4. Known Issues and Limitations
+
+
+- The model is designed to translate **English to French** only.
+- Translation quality depends on the training data and may be less accurate for long, complex, or uncommon sentences.
+- The application is intended for educational purposes and is not suitable for professional translation tasks.
+- The trained model (`translator.keras`) is relatively large, which can make deployment on some free cloud hosting platforms challenging due to storage or memory limitations.
+- I attempted to deploy the application on platforms such as Render and Railway. Although the project runs successfully locally using Docker, I encountered deployment issues related to the large model file and hosting platform limitations.
 
